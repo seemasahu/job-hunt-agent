@@ -1,7 +1,7 @@
 {
   "name": "job-hunt-agent",
-  "version": "1.0.0",
-  "description": "Find matching jobs, screen your resume against each job with ATS, recruiter and hiring-manager reviewer agents, tailor only when needed, and apply to a few strong jobs a day in Chrome.",
+  "version": "1.1.0",
+  "description": "Find matching jobs, screen your resume against each job with ATS, recruiter and hiring-manager reviewer agents, tailor only when needed, and fill in applications for a few strong jobs a day in Chrome for you to review and submit.",
   "author": { "name": "Seema Sahu", "url": "https://github.com/seemasahu" },
   "license": "MIT",
   "homepage": "https://github.com/seemasahu/job-hunt-agent",

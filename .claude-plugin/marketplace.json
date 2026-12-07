@@ -6,7 +6,7 @@
     {
       "name": "job-hunt-agent",
       "source": "./",
-      "description": "Find matching jobs, screen your resume with ATS, recruiter and hiring-manager agents, and apply to a few strong jobs a day."
+      "description": "Find matching jobs, screen your resume with ATS, recruiter and hiring-manager agents, and fill in applications for a few strong jobs a day for you to review and submit."
     }
   ]
 }
