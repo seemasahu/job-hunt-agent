@@ -1,12 +1,12 @@
 {
   "name": "seemasahu-plugins",
-  "description": "Job Hunt Agent: screen your resume with three reviewer agents before applying.",
+  "description": "Resume Job Match: screen your resume with three reviewer agents before applying.",
   "owner": {
     "name": "Seema Sahu"
   },
   "plugins": [
     {
-      "name": "job-hunt-agent",
+      "name": "resume-job-match",
       "source": "./",
       "description": "Screen your resume against a job before you apply. Three reviewer agents (ATS, recruiter, hiring manager) score it, flag what would get it rejected, and suggest honest fixes."
     }

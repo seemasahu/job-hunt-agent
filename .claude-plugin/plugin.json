@@ -1,5 +1,5 @@
 {
-  "name": "job-hunt-agent",
+  "name": "resume-job-match",
   "version": "1.2.0",
   "description": "Screen your resume against a job before you apply. Three reviewer agents (ATS, recruiter, hiring manager) score it, flag what would get it rejected, and suggest honest fixes.",
   "author": {

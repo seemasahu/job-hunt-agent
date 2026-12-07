@@ -1,8 +1,8 @@
-# Job Hunt Agent
+# Resume Job Match
 
 A Claude plugin that screens your resume against a job before you apply.
 
-Most resumes are rejected before a hiring manager reads them. Job Hunt Agent checks your resume against a job the way hiring teams do: first the ATS, then a recruiter, then the hiring manager. You see whether it would pass all three, and what to fix, before you spend an application on it.
+Most resumes are rejected before a hiring manager reads them. Resume Job Match checks your resume against a job the way hiring teams do: first the ATS, then a recruiter, then the hiring manager. You see whether it would pass all three, and what to fix, before you spend an application on it.
 
 ## What it does
 
@@ -31,14 +31,14 @@ You apply yourself. The plugin does not open job sites or submit anything for yo
 1. Add the plugin to Claude. In Claude Code, run:
 
    ```
-   /plugin install job-hunt-agent --marketplace seemasahu/job-hunt-agent
+   /plugin install resume-job-match --marketplace seemasahu/job-hunt-agent
    ```
 2. Share a job link or paste the job description, attach your resume PDF, and say "screen my resume for this job".
 
 In Claude Code you can also call a skill directly:
 
 ```
-/job-hunt-agent:resume-screen-review <job link>
+/resume-job-match:resume-screen-review <job link>
 ```
 
 ## Example prompts
