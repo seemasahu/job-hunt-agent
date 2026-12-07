@@ -28,7 +28,11 @@ For each matching job it finds:
 
 ## Setup
 
-1. Add the plugin to Claude.
+1. Add the plugin to Claude. In Claude Code, run:
+
+   ```
+   /plugin install job-hunt-agent --marketplace seemasahu/job-hunt-agent
+   ```
 2. Connect Claude in Chrome and Google Drive.
 3. Say "run my job search". On the first run, Claude asks for your resume location, target roles, locations, daily limit and standing form answers, then reuses them.
 
