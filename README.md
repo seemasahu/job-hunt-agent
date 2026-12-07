@@ -53,6 +53,7 @@ For each matching job it finds:
 ## Privacy
 
 - The plugin collects nothing and sends nothing to the author or any server.
+- When it fills in an application, your resume and form answers go to the job site you are applying on (for example LinkedIn, Greenhouse, Ashby, Lever or the employer's own careers site), through your own browser. Nothing is sent until you review the application and submit it.
 - Your resume and LinkedIn profile are read only when you ask, and only to screen your resume and fill in applications.
 - Nothing is saved between conversations, and your personal details are not stored in the plugin files.
 - Claude never handles passwords, CAPTCHAs, SSNs or ID numbers. It hands those back to you.
