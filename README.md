@@ -35,6 +35,8 @@ For each matching job it finds:
    ```
 2. Connect Claude in Chrome and Google Drive.
 3. Say "run my job search". Claude asks for your resume location, target roles, locations, daily limit and standing form answers, and uses them for that conversation.
+4. Terminal use
+      /job-hunt-agent:resume-screen-review <job link>
 
 ## Example prompts
 
