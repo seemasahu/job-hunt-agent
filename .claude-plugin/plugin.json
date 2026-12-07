@@ -1,0 +1,6 @@
+{
+  "name": "job-hunt-agent",
+  "version": "1.0.0",
+  "description": "Find matching jobs, screen your resume against each job with ATS, recruiter and hiring-manager reviewer agents, tailor only when needed, and apply to a few strong jobs a day in Chrome.",
+  "keywords": ["jobs", "job search", "resume", "ATS", "career", "apply"]
+}
