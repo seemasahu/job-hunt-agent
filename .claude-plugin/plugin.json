@@ -1,10 +1,20 @@
 {
   "name": "job-hunt-agent",
-  "version": "1.1.0",
-  "description": "Find matching jobs, screen your resume against each job with ATS, recruiter and hiring-manager reviewer agents, tailor only when needed, and fill in applications for a few strong jobs a day in Chrome for you to review and submit.",
-  "author": { "name": "Seema Sahu", "url": "https://github.com/seemasahu" },
+  "version": "1.2.0",
+  "description": "Screen your resume against a job before you apply. Three reviewer agents (ATS, recruiter, hiring manager) score it, flag what would get it rejected, and suggest honest fixes.",
+  "author": {
+    "name": "Seema Sahu",
+    "url": "https://github.com/seemasahu"
+  },
   "license": "MIT",
   "homepage": "https://github.com/seemasahu/job-hunt-agent",
   "repository": "https://github.com/seemasahu/job-hunt-agent",
-  "keywords": ["jobs", "job search", "resume", "ATS", "career", "apply"]
+  "keywords": [
+    "jobs",
+    "job search",
+    "resume",
+    "ATS",
+    "career",
+    "interview"
+  ]
 }

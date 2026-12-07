@@ -10,7 +10,7 @@ Three reviewers check the user's resume against one job description, in order. E
 ## Inputs
 
 1. Job description: a link (fetch it) or pasted text. If it's missing, ask for it.
-2. Resume: the PDF the user attaches. If none, use the master resume file the user has named in their settings (see "User settings" in the job-search-and-apply skill). If you don't know where it is, ask once. Extract the text with pdftotext so the ATS agent sees what a parser sees.
+2. Resume: the PDF the user attaches, or the file they point to in this conversation. If there is none, ask once. Extract the text with pdftotext so the ATS agent sees what a parser sees.
 3. Pass the agents only the resume text, the JD text, and the earlier reports. Tell each agent: judge only what is written. Never invent facts about the candidate.
 
 ## Agent 1: ATS screen
@@ -54,7 +54,7 @@ Check every rewrite with the ai-writing-check skill so it sounds like the user.
 ## If the user says to apply the fixes
 
 - Rebuild the resume as a PDF with the same file name and layout as their master (no company name in the file name).
-- Save tailored copies only in the folder the user chose for applied resumes. Don't touch the master copy unless they ask.
+- Save the tailored copy only where the user says. Don't touch the master copy unless they ask.
 - Optionally re-run Agent 1 on the new version and show the score change.
 
 ## Rules
