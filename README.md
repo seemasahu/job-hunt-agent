@@ -28,18 +28,8 @@ You apply yourself. The plugin does not open job sites or submit anything for yo
 
 ## Setup
 
-1. Add the plugin to Claude. In Claude Code, run:
-
-   ```
-   /plugin install resume-job-match --marketplace seemasahu/job-hunt-agent
-   ```
+1. Add Resume Job Match from the Claude plugin directory.
 2. Share a job link or paste the job description, attach your resume PDF, and say "screen my resume for this job".
-
-In Claude Code you can also call a skill directly:
-
-```
-/resume-job-match:resume-screen-review <job link>
-```
 
 ## Example prompts
 
